@@ -1,8 +1,8 @@
 {
-  "client_version": "1.0.0",
+  "client_version": "1.0.1",
   "server_version": "V1.0",
   "discord_url": "https://discord.gg/8FbXpkrJhN",
-  "changelog": "귤빛마을 정식 출시 V1.0 최초 버전",
+  "changelog": "메인 화면 디스코드 버튼 주소 수정",
   "notices": [
     {
       "badge": "공지",
@@ -24,5 +24,11 @@
     }
   ],
   "remove_files": [],
-  "files": []
+  "files": [
+    {
+      "path": "config/fancymenu/customization/title_screen_layout_1.txt",
+      "url": "https://github.com/kimruud/gyulbit-client/releases/download/v1.0.1/title_screen_layout_1.txt",
+      "sha256": ""
+    }
+  ]
 }
