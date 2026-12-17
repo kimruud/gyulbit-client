@@ -1,8 +1,11 @@
 {
-  "client_version": "1.0.1",
+  "client_version": "1.0.2",
+  "launcher_version": "1.0.1",
+  "launcher_url": "https://github.com/kimruud/gyulbit-client/releases/download/v1.0.2/GyulbitLauncher.exe",
   "server_version": "V1.0",
+  "maintenance": false,
   "discord_url": "https://discord.gg/8FbXpkrJhN",
-  "changelog": "메인 화면 디스코드 버튼 주소 수정",
+  "changelog": "런처 무중단 플레이리스트(/노래 연동) · 실시간 볼륨 조절 · 점검중/오프라인 실행 차단 추가",
   "notices": [
     {
       "badge": "공지",
@@ -11,16 +14,16 @@
       "body": "귤빛마을 공식 전용 클라이언트입니다. 최초 1회 [정품 로그인] 후 [귤빛마을 시작]을 눌러주세요!"
     },
     {
-      "badge": "안내",
-      "title": "🎵 플레이리스트 · 전체 캐릭터 GUI · 경고 HUD 적용",
-      "date": "정식오픈",
-      "body": "Shift+F 메뉴와 /노래 명령어로 귤빛마을 전용 테마곡과 크리퍼/용암/내구도 경고를 이용해보세요."
+      "badge": "업데이트",
+      "title": "🎵 런처 무중단 플레이리스트 & /노래 실시간 연동",
+      "date": "v1.0.2",
+      "body": "월드 이동 시에도 끊김 없이 이어 재생되며, 인게임 /노래 명령어와 실시간 볼륨 조절을 지원합니다."
     },
     {
       "badge": "자동패치",
-      "title": "🔄 업데이트 버튼 한 번으로 최신 모드 자동 동기화",
+      "title": "🔄 업데이트 버튼 한 번으로 런처·모드 자동 동기화",
       "date": "편의기능",
-      "body": "서버에 새 모드나 리소스팩이 추가되면 런처 하단 [업데이트] 버튼만 눌러 자동 패치할 수 있습니다."
+      "body": "새 업데이트가 나오면 런처 하단 [업데이트] 버튼 한 번으로 자동 패치됩니다."
     }
   ],
   "remove_files": [],
