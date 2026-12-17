@@ -1,11 +1,11 @@
 {
-  "client_version": "1.0.2",
-  "launcher_version": "1.0.1",
-  "launcher_url": "https://github.com/kimruud/gyulbit-client/releases/download/v1.0.2/GyulbitLauncher.exe",
+  "client_version": "1.0.3",
+  "launcher_version": "1.0.2",
+  "launcher_url": "https://github.com/kimruud/gyulbit-client/releases/download/v1.0.3/GyulbitLauncher.exe",
   "server_version": "V1.0",
   "maintenance": false,
   "discord_url": "https://discord.gg/8FbXpkrJhN",
-  "changelog": "런처 무중단 플레이리스트(/노래 연동) · 실시간 볼륨 조절 · 점검중/오프라인 실행 차단 추가",
+  "changelog": "리소스팩 전곡 자동 스캔 · 재생 시간(0:00) 버그 수정 · 원곡자 이준성(김루드) 표기 반영",
   "notices": [
     {
       "badge": "공지",
@@ -15,9 +15,9 @@
     },
     {
       "badge": "업데이트",
-      "title": "🎵 런처 무중단 플레이리스트 & /노래 실시간 연동",
-      "date": "v1.0.2",
-      "body": "월드 이동 시에도 끊김 없이 이어 재생되며, 인게임 /노래 명령어와 실시간 볼륨 조절을 지원합니다."
+      "title": "🎵 플레이리스트 전곡 자동 스캔 & 재생 시간 수정",
+      "date": "v1.0.3",
+      "body": "리소스팩에 담긴 모든 곡이 자동 표시되며, 재생 시간·탐색 바·실시간 볼륨 조절이 정상 작동합니다."
     },
     {
       "badge": "자동패치",
