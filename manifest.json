@@ -1,13 +1,19 @@
 {
-  "client_version": "1.0.10",
-  "version": "1.0.10",
+  "client_version": "1.0.11",
+  "version": "1.0.11",
   "launcher_version": "1.0.6",
   "launcher_url": "https://github.com/kimruud/gyulbit-client/releases/download/v1.0.6/GyulbitLauncher.exe",
   "server_version": "V1.0",
   "maintenance": false,
   "discord_url": "https://discord.gg/8FbXpkrJhN",
-  "changelog": "귤빛마을 공식 리소스팩 업데이트 (초대형 3D 캐시 농기계 2종 & 로열 스프링클러 전용 모델 추가)",
+  "changelog": "프리미엄 캐시 부티크 초고퀄 일러스트 UI 전면 개편 & 뽑기·캐시 전용 모드 업데이트",
   "notices": [
+    {
+      "badge": "업데이트",
+      "title": "💎 로열 캐시 부티크 초고퀄 UI & 상점 개편!",
+      "date": "v1.0.11",
+      "body": "캐시 상점이 13종 전용 일러스트와 판타지 곡선 UI로 전면 리뉴얼되었습니다! Shift+F 또는 스폰 [캐시상점] NPC 우클릭으로 이용할 수 있으며, 일반 상점은 스폰 상점 NPC를 이용해 주세요."
+    },
     {
       "badge": "업데이트",
       "title": "🌟 초대형 3D 로열 농기계 2종 & 로열 스프링클러!",
@@ -24,7 +30,7 @@
       "badge": "업데이트",
       "title": "🚜 3D 농기계 출시 & 리소스팩 v1.0.7",
       "date": "v1.0.7",
-      "body": "일반·커스텀 콤바인과 파종기(소/중/대)가 추가되었습니다! Shift+F 경제 메뉴의 [농기계 상점]에서 구매할 수 있습니다."
+      "body": "일반·커스텀 콤바인과 파종기(소/중/대)가 추가되었습니다! 스폰 농기계 상점 NPC에서 구매할 수 있습니다."
     },
     {
       "badge": "공지",
@@ -47,7 +53,9 @@
   ],
   "remove_files": [
     "resourcepacks/Gyulbit_ResourcePack_v1.0.7.zip",
-    "resourcepacks/귤빛마을 공식 리소스팩.zip"
+    "resourcepacks/귤빛마을 공식 리소스팩.zip",
+    "mods/gyulbitgacha-3.0.0.jar",
+    "mods/gyulbitgacha-1.0.0.jar"
   ],
   "files": [
     {
@@ -62,6 +70,10 @@
     {
       "path": "mods/gyulphone-1.0.0.jar",
       "url": "https://github.com/kimruud/gyulbit-client/releases/download/v1.0.8/gyulphone-1.0.0.jar"
+    },
+    {
+      "path": "mods/gyulbitgacha-1.0.11.jar",
+      "url": "https://github.com/kimruud/gyulbit-client/releases/download/v1.0.11/gyulbitgacha-1.0.11.jar"
     }
   ]
 }
