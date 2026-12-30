@@ -1,13 +1,19 @@
 {
-  "client_version": "2.0.0",
-  "version": "2.0.0",
+  "client_version": "2.0.1",
+  "version": "2.0.1",
   "launcher_version": "1.0.6",
   "launcher_url": "https://github.com/kimruud/gyulbit-client/releases/download/v1.0.6/GyulbitLauncher.exe",
   "server_version": "V1.0",
   "maintenance": false,
   "discord_url": "https://discord.gg/8FbXpkrJhN",
-  "changelog": "배틀패스·도감·칭호·펫·플레이리스트·통합레벨·파티·길드 UI 개편 업데이트",
+  "changelog": "은행 적금 기간 선택(1~30일) 기능 추가 및 대장장이 NPC 연동",
   "notices": [
+    {
+      "badge": "업데이트",
+      "title": "🍊 v2.0.1 적금 기간 선택 추가 & 대장장이 NPC 연동",
+      "date": "v2.0.1",
+      "body": "은행 적금 탭에서 1일~30일 기간을 선택해 가입할 수 있도록 수정되었으며, 스폰 대장장이 NPC를 우클릭하면 장비 수리·강화 메뉴가 바로 열립니다."
+    },
     {
       "badge": "업데이트",
       "title": "🍊 v2.0.0 주요 메뉴 UI 개편 업데이트",
@@ -62,7 +68,8 @@
     "resourcepacks/귤빛마을 공식 리소스팩.zip",
     "mods/gyulbitgacha-3.0.0.jar",
     "mods/gyulbitgacha-1.0.0.jar",
-    "mods/gyulbitgacha-1.0.11.jar"
+    "mods/gyulbitgacha-1.0.11.jar",
+    "mods/gyulbitgacha-2.0.0.jar"
   ],
   "files": [
     {
@@ -79,8 +86,8 @@
       "url": "https://github.com/kimruud/gyulbit-client/releases/download/v1.0.8/gyulphone-1.0.0.jar"
     },
     {
-      "path": "mods/gyulbitgacha-2.0.0.jar",
-      "url": "https://github.com/kimruud/gyulbit-client/releases/download/v2.0.0/gyulbitgacha-3.0.0.jar"
+      "path": "mods/gyulbitgacha-2.0.1.jar",
+      "url": "https://github.com/kimruud/gyulbit-client/releases/download/v2.0.1/gyulbitgacha-3.0.0.jar"
     }
   ]
 }
